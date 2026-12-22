@@ -33,4 +33,6 @@ The earlier overview also named [iCORP.PRO](https://icorp.pro/), which currently
 
 Each current About pack has a public accessibility page. Start at [AIR RISE INC accessibility](https://lenin1937.github.io/airriseinc/accessibility.html).
 
+Directory notes: [ACCESSIBILITY.md](ACCESSIBILITY.md)
+
 Contact: `alert@airriseinc.com`
